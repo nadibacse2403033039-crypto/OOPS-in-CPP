@@ -1,0 +1,6 @@
+# depslib dependency file v1.0
+1746157883 source:c:\users\valentino\documents\c pro\p1\main.c
+	<stdio.h>
+	<stdlib.h>
+	<time.h>
+
